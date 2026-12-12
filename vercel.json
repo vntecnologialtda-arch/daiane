@@ -1,4 +1,17 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "nextjs"
+  "framework": "nextjs",
+  "build": {
+    "env": {
+      "SITE_URL": "https://daianecardoso.vercel.app"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "daiane-azure.vercel.app" }],
+      "destination": "https://daianecardoso.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
 }
