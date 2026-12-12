@@ -1,0 +1,26 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+/build/
+/.vercel/
+
+# Originais locais dos cards publicados em WebP
+/public/images/cards/*.png
+
+# Local environment files
+.env*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+*.swp
