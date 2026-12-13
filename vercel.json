@@ -8,7 +8,13 @@
   },
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
+      "has": [{ "type": "host", "value": "daiane-azure.vercel.app" }],
+      "destination": "https://daianecardoso.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
       "has": [{ "type": "host", "value": "daiane-azure.vercel.app" }],
       "destination": "https://daianecardoso.vercel.app/:path*",
       "permanent": true
